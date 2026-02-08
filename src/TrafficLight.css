@@ -1,0 +1,53 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.box{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    font-family: system-ui;
+}
+.timer{
+    position: absolute;
+    top: 80px;
+    right: 80px;
+    width: 150px;
+    height: 150px;
+    font-size: 5em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(0, 255, 157);
+    background-color: rgb(3, 139, 76);
+    border-radius: 20px;
+}
+.trafficlight-stand{
+    width: 200px;
+    height: 600px;
+    padding: 15px;
+    background-color: #26235c;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+.circle{
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background-color: #8277d3;
+}
+.red{
+    background-color: rgb(255, 75, 75);
+}
+.yellow{
+    background-color: rgb(255, 255, 86);
+}
+.green{
+    background-color: rgb(62, 218, 62);
+}
